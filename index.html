@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Challa Sri Kausik — Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Challa Sri Kausik (Lucky000-arch) — Desktop Apps, Computer Vision, Digital Signal Processing, Systems & Full-Stack Web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>kausik<span class="muted">.dev</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/Lucky000-arch" target="_blank" rel="noreferrer" class="nav-cta">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">CHALLA SRI KAUSIK · MGIT ECE</p>
+      <h1>Building practical software from signal pipelines to desktop &amp; web apps.</h1>
+      <p class="hero-copy">
+        I work across systems programming in C, real-time image processing with OpenCV,
+        digital signal analysis in GNU Octave, and full-stack TypeScript applications.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="https://github.com/Lucky000-arch" target="_blank" rel="noreferrer" class="btn btn-secondary">View GitHub Profile</a>
+      </div>
+
+      <dl class="quick-stats">
+        <div>
+          <dt>Focus Areas</dt>
+          <dd>Desktop · CV · DSP · Web</dd>
+        </div>
+        <div>
+          <dt>Primary Stack</dt>
+          <dd>TypeScript · Python · C · Octave</dd>
+        </div>
+        <div>
+          <dt>GitHub Handle</dt>
+          <dd>@Lucky000-arch</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="desktop-web" role="tab" aria-selected="false">Desktop &amp; Web</button>
+          <button class="filter-btn" data-filter="cv-dsp" role="tab" aria-selected="false">Vision &amp; DSP</button>
+          <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems / C</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card featured" data-category="desktop-web">
+          <div class="card-top">
+            <span class="tag">Desktop App · Flagship</span>
+            <a href="https://github.com/Lucky000-arch/CodePet" target="_blank" rel="noreferrer" class="repo-link">Repo ↗</a>
+          </div>
+          <h3>CodePet</h3>
+          <p>
+            A local-first transparent Windows coding companion built with Electron, React, and strict TypeScript.
+            Features pixel-art animations, a focus timer, opt-in directory monitoring, and offline Windows Speech voice commands without telemetry.
+          </p>
+          <ul class="tech-list">
+            <li>Electron</li>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Vite</li>
+            <li>Vitest</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-category="cv-dsp">
+          <div class="card-top">
+            <span class="tag">Computer Vision</span>
+            <a href="https://github.com/Lucky000-arch/vision-lab-opencv" target="_blank" rel="noreferrer" class="repo-link">Repo ↗</a>
+          </div>
+          <h3>Vision Lab (OpenCV)</h3>
+          <p>
+            Interactive desktop image processing suite supporting 11 live-tuned operations: Gaussian/Median/Bilateral smoothing,
+            Sobel &amp; Canny edge detection, CLAHE enhancement, cartoon/sketch stylization, and Haar Cascade face &amp; eye detection.
+          </p>
+          <ul class="tech-list">
+            <li>Python</li>
+            <li>OpenCV</li>
+            <li>NumPy</li>
+            <li>Pillow</li>
+            <li>Tkinter</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-category="cv-dsp">
+          <div class="card-top">
+            <span class="tag">Signal Processing</span>
+            <a href="https://github.com/Lucky000-arch/dsp-signal-pipeline" target="_blank" rel="noreferrer" class="repo-link">Repo ↗</a>
+          </div>
+          <h3>DSP Signal Pipeline</h3>
+          <p>
+            Modular digital signal processing pipeline supporting synthetic waveforms, WAV, CSV, and MAT inputs.
+            Performs time-domain statistics, FFT/PSD spectral analysis, IIR/FIR/notch filtering, SNR/RMSE benchmarking, and multi-format export.
+          </p>
+          <ul class="tech-list">
+            <li>GNU Octave</li>
+            <li>Python</li>
+            <li>FFT / PSD</li>
+            <li>IIR &amp; FIR Filters</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-category="systems">
+          <div class="card-top">
+            <span class="tag">Data Structures · C</span>
+            <a href="https://github.com/Lucky000-arch/social-network-graph-c" target="_blank" rel="noreferrer" class="repo-link">Repo ↗</a>
+          </div>
+          <h3>Social Network Graph Analyzer</h3>
+          <p>
+            Terminal-based undirected graph engine implemented with adjacency lists in C.
+            Provides Level-2 BFS friend recommendations ranked by mutual connections, DFS connectivity verification, file persistence, and Graphviz DOT visualization.
+          </p>
+          <ul class="tech-list">
+            <li>C</li>
+            <li>BFS / DFS</li>
+            <li>Adjacency List</li>
+            <li>Graphviz</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-category="desktop-web">
+          <div class="card-top">
+            <span class="tag">Full-Stack Web · Private</span>
+            <span class="private-pill">Private Repo</span>
+          </div>
+          <h3>Event Operations Platform (MGIT ECE)</h3>
+          <p>
+            End-to-end event operations platform built with Next.js App Router, Tailwind CSS, Three.js, and Supabase.
+            Supports role-based approvals, vendor &amp; budget tracking, media capture, and strict public/workspace data boundaries.
+          </p>
+          <ul class="tech-list">
+            <li>Next.js 14</li>
+            <li>TypeScript</li>
+            <li>Supabase</li>
+            <li>Tailwind CSS</li>
+            <li>Three.js</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="toolkit" class="section container">
+      <p class="eyebrow">CAPABILITIES</p>
+      <h2>Engineering Toolkit</h2>
+      <div class="toolkit-grid">
+        <div class="toolkit-box">
+          <h3>Languages</h3>
+          <p>C, Python, TypeScript, JavaScript, GNU Octave / MATLAB, SQL</p>
+        </div>
+        <div class="toolkit-box">
+          <h3>Applications &amp; Web</h3>
+          <p>Electron, React, Next.js (App Router), Tailwind CSS, Three.js, Tkinter</p>
+        </div>
+        <div class="toolkit-box">
+          <h3>Signals, Vision &amp; Data</h3>
+          <p>OpenCV, NumPy, FFT &amp; Spectral Analysis, Digital Filter Design, Graph Algorithms</p>
+        </div>
+        <div class="toolkit-box">
+          <h3>Backend &amp; Workflow</h3>
+          <p>Supabase (Postgres, Auth, RLS), Git &amp; GitHub, Vitest, Graphviz</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-section">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Open to collaborations, internships &amp; interesting builds.</h2>
+          <p class="muted-copy">
+            Feel free to reach out by email or explore my code directly on GitHub.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:srikausikchalla@gmail.com" class="btn btn-primary">srikausikchalla@gmail.com</a>
+          <a href="https://github.com/Lucky000-arch" target="_blank" rel="noreferrer" class="btn btn-secondary">github.com/Lucky000-arch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>© <span id="year"></span> Challa Sri Kausik</span>
+    <span>Built cleanly with HTML, CSS &amp; Vanilla JS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
